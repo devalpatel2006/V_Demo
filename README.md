@@ -54,7 +54,7 @@ Create a Dart file (e.g., `app_config.dart`) with your:
 ```dart
 const String LOGIN_EMAIL = "example@email.com";
 const String LOGIN_PASSWORD = "your_password";
-const String AGORA_APP_ID = "your_agora_app_id";
+const String APP_ID = "your_agora_app_id";
 const String AGORA_TOKEN = "your_agora_token"; // Can be static for demo
 ```
 

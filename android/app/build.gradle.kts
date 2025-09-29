@@ -54,3 +54,6 @@ dependencies {
     implementation("io.agora.rtc:full-screen-sharing:${agora_sdk_version}")
 }
 
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
